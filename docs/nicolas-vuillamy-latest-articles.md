@@ -2,7 +2,7 @@
 
 _(paper, in [Programmez Magazine (FR)](https://www.programmez.com/))_
 
-[![image](https://github.com/nvuillam/nvuillam/assets/17500430/9c280b00-a3bd-4417-9c0c-f1605c22fa8b)]((https://www.programmez.com/magazine/article/megalinter-votre-meilleur-allie-pour-du-code-clean-et-securise)) 
+[![image](https://github.com/nvuillam/nvuillam/assets/17500430/9c280b00-a3bd-4417-9c0c-f1605c22fa8b)](https://www.programmez.com/magazine/article/megalinter-votre-meilleur-allie-pour-du-code-clean-et-securise) 
 
 _(paper, in [Programmez Magazine (FR)](https://www.programmez.com/))_
 

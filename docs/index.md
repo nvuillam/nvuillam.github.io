@@ -26,6 +26,9 @@ You can follow and contact me on:
 
 To support my open-source work, you can **star my repositorie**s, **follow me on github** or even [**sponsor me**](https://github.com/sponsors/nvuillam) :)
 
+[![GitHub Sponsors](https://img.shields.io/github/sponsors/nvuillam?label=Sponsor%20me&logo=githubsponsors&color=EA4AAA)](https://github.com/sponsors/nvuillam)
+[![GitHub followers](https://img.shields.io/github/followers/nvuillam?label=Follow&style=social)](https://github.com/nvuillam)
+
 [![Buy Me a Coffee](https://github.com/user-attachments/assets/c9d701de-0f1c-4c9d-a905-f63f1acb4b95)](https://buymeacoffee.com/nicolasvuillamy)
 
 ---
