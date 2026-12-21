@@ -6,7 +6,7 @@
   * [Open-source projects](#open-source-projects)
   * [Speaker activities](#speaker-activities)
     * [Agenda](#agenda)
-    * [Past Events](#past-events)Fwro
+    * [Past Events](#past-events)
   * [Webinars & Podcasts](#webinars--podcasts)
   * [Latest articles](#latest-articles)
   * [Other media](#other-media)
@@ -34,6 +34,9 @@ You can follow and contact me on:
 
 To support my open-source work, you can **star my repositorie**s, **follow me on github** or even [**sponsor me**](https://github.com/sponsors/nvuillam) :)
 
+[![GitHub Sponsors](https://img.shields.io/github/sponsors/nvuillam?label=Sponsor%20me&logo=githubsponsors&color=EA4AAA)](https://github.com/sponsors/nvuillam)
+[![GitHub followers](https://img.shields.io/github/followers/nvuillam?label=Follow&style=social)](https://github.com/nvuillam)
+
 [![Buy Me a Coffee](https://github.com/user-attachments/assets/c9d701de-0f1c-4c9d-a905-f63f1acb4b95)](https://buymeacoffee.com/nicolasvuillamy)
 
 ---
@@ -46,10 +49,11 @@ I created and still maintain several open-source projects:
 | --- | --- | --- |
 | [MegaLinter](#megalinter) | Open-source CI/CD linter to ensure code consistency across projects | [![GitHub stars](https://img.shields.io/github/stars/megalinter/megalinter?cacheSeconds=3600)](https://github.com/megalinter/megalinter/stargazers/) |
 | [sfdx-hardis](#sfdx-hardis) | Salesforce DX plugin with many productivity commands | [![Downloads/week](https://img.shields.io/npm/dw/sfdx-hardis.svg)](https://npmjs.org/package/sfdx-hardis) |
-| [vscode-sfdx-hardis](#vscode-sfdx-hardis) | VS Code extension embedding `sfdx-hardis` for GUI workflows | [![Installs](https://img.shields.io/visual-studio-marketplace/i/NicolasVuillamy.vscode-sfdx-hardis)](https://marketplace.visualstudio.com/items?itemName=NicolasVuillamy.vscode-sfdx-hardis) |
+| [vscode-sfdx-hardis](#vscode-sfdx-hardis) | VS Code extension embedding `sfdx-hardis` for GUI workflows | [![Open VSX Downloads](https://img.shields.io/open-vsx/dt/NicolasVuillamy/vscode-sfdx-hardis?label=installs)](https://open-vsx.org/extension/NicolasVuillamy/vscode-sfdx-hardis) |
 | [npm-groovy-lint](#npm-groovy-lint) | Groovy linter, formatter and auto-fixer | [![Downloads/week](https://img.shields.io/npm/dw/npm-groovy-lint.svg)](https://npmjs.org/package/npm-groovy-lint) |
-| [vscode-groovy-lint](#vscode-groovy-lint) | VS Code extension wrapping `npm-groovy-lint` | [![Installs](https://img.shields.io/visual-studio-marketplace/i/NicolasVuillamy.vscode-groovy-lint)](https://marketplace.visualstudio.com/items?itemName=NicolasVuillamy.vscode-groovy-lint) |
+| [vscode-groovy-lint](#vscode-groovy-lint) | VS Code extension wrapping `npm-groovy-lint` | [![Open VSX Downloads](https://img.shields.io/open-vsx/dt/NicolasVuillamy/vscode-groovy-lint?label=installs)](https://open-vsx.org/extension/NicolasVuillamy/vscode-groovy-lint) |
 | [java-caller](#java-caller) | Library to deliver and execute Java apps from Node/npm | [![Downloads/week](https://img.shields.io/npm/dw/java-caller.svg)](https://www.npmjs.com/package/java-caller) |
+| [njre](#njre) | Library to install and use a Java runtime (JRE or JDK) from Node/npm | [![Downloads/week](https://img.shields.io/npm/dw/njre.svg)](https://www.npmjs.com/package/njre) |
 | [node-sarif-builder](#node-sarif-builder) | Module to build SARIF logs in JavaScript/TypeScript apps | [![Downloads/week](https://img.shields.io/npm/dw/node-sarif-builder.svg)](https://npmjs.org/package/node-sarif-builder) |
 | [markdown-table-formatter](#markdown-table-formatter) | Utility to automatically format markdown tables | [![Downloads/week](https://img.shields.io/npm/dw/markdown-table-formatter.svg)](https://npmjs.org/package/markdown-table-formatter) |
 | [github-dependents-info](#github-dependents-info) | Collect info about repo dependents; outputs JSON, markdown and badge | [![PyPI - Downloads](https://img.shields.io/pypi/dm/github-dependents-info)](https://pypi.org/project/github-dependents-info/) |
@@ -63,15 +67,16 @@ I also contribute to many others :)
 [![MegaLinter Banner](https://github.com/oxsecurity/megalinter/raw/main/docs/assets/images/megalinter-banner.png)](https://megalinter.io)
 
 ![GitHub release](https://img.shields.io/github/v/release/megalinter/megalinter?sort=semver)
-[![Docker Pulls](https://img.shields.io/badge/docker%20pulls-3.1M-blue)](https://megalinter.github.io/flavors/)
+[![Docker Pulls](https://img.shields.io/badge/docker%20pulls-30.4M-blue)](https://megalinter.io/latest/flavors/)
 [![Downloads/week](https://img.shields.io/npm/dw/mega-linter-runner.svg)](https://npmjs.org/package/mega-linter-runner)
 [![GitHub stars](https://img.shields.io/github/stars/megalinter/megalinter?cacheSeconds=3600)](https://github.com/megalinter/megalinter/stargazers/)
 [![GitHub contributors](https://img.shields.io/github/contributors/oxsecurity/megalinter.svg)](https://gitHub.com/oxsecurity/megalinter/graphs/contributors/)
-[![MegaLinter](https://github.com/megalinter/megalinter/workflows/MegaLinter/badge.svg?branch=main)](https://github.com/megalinter/megalinter/actions?query=workflow%3AMegaLinter+branch%3Amain)
+[![Used by](https://img.shields.io/static/v1?label=Used%20by&message=6526&color=informational&logo=slickpic)](https://github.com/oxsecurity/megalinter/blob/main/docs/used-by-stats.md)
+[![MegaLinter](https://github.com/oxsecurity/megalinter/actions/workflows/mega-linter.yml/badge.svg?branch=main)](https://github.com/oxsecurity/megalinter/actions/workflows/mega-linter.yml?query=branch%3Amain)
 
 MegaLinter is an **Open-Source** tool for **CI/CD workflows** that analyzes the **consistency of your code**, **IAC**, **configuration**, and **scripts** in your repository sources, to **ensure all your projects sources are clean and formatted** whatever IDE/toolbox is used by their developers, powered by [**OX Security**](https://www.ox.security/?ref=megalinter).
 
-Supporting [**55** languages](https://megalinter.io/latest/supported-linters/#languages), [**24** formats](https://megalinter.io/latest/supported-linters/#formats), [**20** tooling formats](https://megalinter.io/latest/supported-linters/#tooling-formats) and **ready to use out of the box**, as a GitHub action or any CI system **highly configurable** and **free for all uses**.
+Supporting [**66** languages](https://megalinter.io/latest/supported-linters/#languages), [**22** formats](https://megalinter.io/latest/supported-linters/#formats), [**20** tooling formats](https://megalinter.io/latest/supported-linters/#tooling-formats) and **ready to use out of the box**, as a GitHub action or any CI system **highly configurable** and **free for all uses**.
 
 - Online documentation: <https://megalinter.io/>
 - Repository: https://github.com/oxsecurity/megalinter
@@ -88,7 +93,7 @@ Supporting [**55** languages](https://megalinter.io/latest/supported-linters/#la
 ![Docker Pulls](https://img.shields.io/docker/pulls/hardisgroupcom/sfdx-hardis)
 [![GitHub stars](https://img.shields.io/github/stars/hardisgroupcom/sfdx-hardis?cacheSeconds=3600)](https://github.com/hardisgroupcom/sfdx-hardis/stargazers/)
 [![GitHub contributors](https://img.shields.io/github/contributors/hardisgroupcom/sfdx-hardis.svg)](https://gitHub.com/hardisgroupcom/sfdx-hardis/graphs/contributors/)
-[![Mega-Linter](https://github.com/hardisgroupcom/sfdx-hardis/workflows/Mega-Linter/badge.svg?branch=main)](https://github.com/hardisgroupcom/sfdx-hardis/actions?query=workflow%3AMega-Linter+branch%3Amain)
+[![MegaLinter](https://github.com/hardisgroupcom/sfdx-hardis/actions/workflows/mega-linter.yml/badge.svg?branch=main)](https://github.com/hardisgroupcom/sfdx-hardis/actions/workflows/mega-linter.yml?query=branch%3Amain)
 
 Salesforce DX plugin with lots of useful commands allowing to:
 
@@ -105,12 +110,13 @@ References:
 
 ### [vscode-sfdx-hardis](https://github.com/hardisgroupcom/vscode-sfdx-hardis)
 
-[![](https://github.com/hardisgroupcom/vscode-sfdx-hardis/raw/main/resources/extension-demo.gif)](https://marketplace.visualstudio.com/items?itemName=NicolasVuillamy.vscode-sfdx-hardis)
+[![SFDX Hardis for VS Code](https://github.com/hardisgroupcom/sfdx-hardis/raw/main/docs/assets/images/vscode-extension-collage.png)](https://marketplace.visualstudio.com/items?itemName=NicolasVuillamy.vscode-sfdx-hardis)
 
-[![Visual Studio Marketplace Version](https://img.shields.io/visual-studio-marketplace/v/NicolasVuillamy.vscode-sfdx-hardis)](https://marketplace.visualstudio.com/items?itemName=NicolasVuillamy.vscode-sfdx-hardis)
-[![Visual Studio Marketplace Installs](https://img.shields.io/visual-studio-marketplace/i/NicolasVuillamy.vscode-sfdx-hardis)](https://marketplace.visualstudio.com/items?itemName=NicolasVuillamy.vscode-sfdx-hardis)
-[![Mega-Linter](https://github.com/hardisgroupcom/vscode-sfdx-hardis/workflows/Mega-Linter/badge.svg?branch=master)](https://github.com/nvuillam/mega-linter#readme)
-[![GitHub stars](https://img.shields.io/github/stars/hardisgroupcom/vscode-sfdx-hardis.png?label=stars&cacheSeconds=3600)](https://github.com/hardisgroupcom/vscode-sfdx-hardis/stargazers/)
+[![Visual Studio Marketplace Version](https://img.shields.io/github/v/release/hardisgroupcom/vscode-sfdx-hardis?label=VS%20Marketplace&color=blue)](https://marketplace.visualstudio.com/items?itemName=NicolasVuillamy.vscode-sfdx-hardis)
+[![Visual Studio Marketplace Installs](https://img.shields.io/badge/VS%20Code%20installs-15.9k-blue)](https://marketplace.visualstudio.com/items?itemName=NicolasVuillamy.vscode-sfdx-hardis)
+[![Open VSX Downloads](https://img.shields.io/open-vsx/dt/NicolasVuillamy/vscode-sfdx-hardis?label=Open%20VSX%20installs)](https://open-vsx.org/extension/NicolasVuillamy/vscode-sfdx-hardis)
+[![Mega-Linter](https://github.com/hardisgroupcom/vscode-sfdx-hardis/actions/workflows/mega-linter.yml/badge.svg?branch=main)](https://github.com/hardisgroupcom/vscode-sfdx-hardis/actions/workflows/mega-linter.yml?query=branch%3Amain)
+[![GitHub stars](https://img.shields.io/github/stars/hardisgroupcom/vscode-sfdx-hardis?label=stars&cacheSeconds=3600)](https://github.com/hardisgroupcom/vscode-sfdx-hardis/stargazers/)
 
 [Visual Studio Code Extension](https://marketplace.visualstudio.com/items?itemName=NicolasVuillamy.vscode-sfdx-hardis) embedding sfdx-hardis but also other plugins, aiming to allow developers but also admins to work with clicks and not command lines
 
@@ -126,6 +132,7 @@ References:
 [![Mega-Linter](https://github.com/nvuillam/npm-groovy-lint/actions/workflows/mega-linter.yml/badge.svg?branch=main)](https://github.com/nvuillam/npm-groovy-lint/actions/workflows/mega-linter.yml)
 [![GitHub stars](https://img.shields.io/github/stars/nvuillam/npm-groovy-lint?label=stars&cacheSeconds=3600)](https://github.com/nvuillam/npm-groovy-lint/stargazers/)
 [![Docker Pulls](https://img.shields.io/docker/pulls/nvuillam/npm-groovy-lint)](https://hub.docker.com/r/nvuillam/npm-groovy-lint)
+[![Used by](https://img.shields.io/static/v1?label=Used%20by&message=72&color=informational&logo=slickpic)](https://github.com/nvuillam/npm-groovy-lint/blob/main/docs/github-dependents-info.md)
 
 Groovy linter, formatter and auto-fixer
 
@@ -136,10 +143,10 @@ Groovy linter, formatter and auto-fixer
 
 ### [vscode-groovy-lint](https://github.com/nvuillam/vscode-groovy-lint/)
 
-[![Visual Studio Marketplace Version](https://img.shields.io/visual-studio-marketplace/v/NicolasVuillamy.vscode-groovy-lint)](https://marketplace.visualstudio.com/items?itemName=NicolasVuillamy.vscode-groovy-lint)
-[![Visual Studio Marketplace Installs](https://img.shields.io/visual-studio-marketplace/i/NicolasVuillamy.vscode-groovy-lint)](https://marketplace.visualstudio.com/items?itemName=NicolasVuillamy.vscode-groovy-lint)
-[![Mega-Linter](https://github.com/nvuillam/vscode-groovy-lint/workflows/Mega-Linter/badge.svg?branch=master)](https://github.com/nvuillam/mega-linter#readme)
-[![GitHub stars](https://img.shields.io/github/stars/nvuillam/vscode-groovy-lint.png?label=stars&cacheSeconds=3600)](https://github.com/nvuillam/vscode-groovy-lint/stargazers/)
+[![Visual Studio Marketplace Version](https://img.shields.io/github/v/release/nvuillam/vscode-groovy-lint?label=VS%20Marketplace&color=blue)](https://marketplace.visualstudio.com/items?itemName=NicolasVuillamy.vscode-groovy-lint)
+[![Open VSX Downloads](https://img.shields.io/open-vsx/dt/NicolasVuillamy/vscode-groovy-lint?label=Open%20VSX%20installs)](https://open-vsx.org/extension/NicolasVuillamy/vscode-groovy-lint)
+[![Mega-Linter](https://github.com/nvuillam/vscode-groovy-lint/actions/workflows/mega-linter.yml/badge.svg?branch=main)](https://github.com/nvuillam/vscode-groovy-lint/actions/workflows/mega-linter.yml?query=branch%3Amain)
+[![GitHub stars](https://img.shields.io/github/stars/nvuillam/vscode-groovy-lint?label=stars&cacheSeconds=3600)](https://github.com/nvuillam/vscode-groovy-lint/stargazers/)
 
 [Visual Studio Code Extension](https://marketplace.visualstudio.com/items?itemName=NicolasVuillamy.vscode-groovy-lint) embedding npm-groovy-lint
 
@@ -153,7 +160,8 @@ Groovy linter, formatter and auto-fixer
 [![Version](https://img.shields.io/npm/v/java-caller.svg)](https://www.npmjs.com/package/java-caller)
 [![Downloads/week](https://img.shields.io/npm/dw/java-caller.svg)](https://npmjs.org/package/java-caller)
 [![Downloads/total](https://img.shields.io/npm/dt/java-caller.svg)](https://npmjs.org/package/java-caller)
-[![Mega-Linter](https://github.com/nvuillam/node-java-caller/workflows/Mega-Linter/badge.svg)](https://github.com/nvuillam/mega-linter#readme)
+[![Used by](https://img.shields.io/static/v1?label=Used%20by&message=188&color=informational&logo=slickpic)](https://github.com/nvuillam/node-java-caller/blob/main/docs/github-dependents-info.md)
+[![Mega-Linter](https://github.com/nvuillam/node-java-caller/actions/workflows/mega-linter.yml/badge.svg?branch=main)](https://github.com/nvuillam/node-java-caller/actions/workflows/mega-linter.yml?query=branch%3Amain)
 [![GitHub stars](https://img.shields.io/github/stars/nvuillam/node-java-caller?label=stars&cacheSeconds=3600)](https://GitHub.com/nvuillam/node-java-caller/stargazers/)
 
 Library to easily deliver and execute java applications using node/npm
@@ -162,12 +170,28 @@ Library to easily deliver and execute java applications using node/npm
 
 ---
 
+### [njre](https://github.com/nvuillam/njre)
+
+[![Version](https://img.shields.io/npm/v/njre.svg)](https://www.npmjs.com/package/njre)
+[![Downloads/week](https://img.shields.io/npm/dw/njre.svg)](https://npmjs.org/package/njre)
+[![Downloads/total](https://img.shields.io/npm/dt/njre.svg)](https://npmjs.org/package/njre)
+[![Used by](https://img.shields.io/static/v1?label=Used%20by&message=1033&color=informational&logo=slickpic)](https://github.com/nvuillam/njre/blob/main/docs/github-dependents-info.md)
+[![Mega-Linter](https://github.com/nvuillam/njre/actions/workflows/mega-linter.yml/badge.svg?branch=main)](https://github.com/nvuillam/njre/actions/workflows/mega-linter.yml?query=branch%3Amain)
+[![GitHub stars](https://img.shields.io/github/stars/nvuillam/njre?label=stars&cacheSeconds=3600)](https://github.com/nvuillam/njre/stargazers/)
+
+Library to easily install and use a Java runtime (JRE or JDK) from a Node application, used by [java-caller](#java-caller)
+
+- Repository: <https://github.com/nvuillam/njre>
+
+---
+
 ### [node-sarif-builder](https://github.com/nvuillam/node-sarif-builder)
 
 [![Version](https://img.shields.io/npm/v/node-sarif-builder.svg)](https://npmjs.org/package/node-sarif-builder)
 [![Downloads/week](https://img.shields.io/npm/dw/node-sarif-builder.svg)](https://npmjs.org/package/node-sarif-builder)
 [![Downloads/total](https://img.shields.io/npm/dt/node-sarif-builder.svg)](https://npmjs.org/package/node-sarif-builder)
-[![Mega-Linter](https://github.com/nvuillam/node-sarif-builder/workflows/MegaLinter/badge.svg?branch=main)](https://megalinter.github.io/)
+[![Used by](https://img.shields.io/static/v1?label=Used%20by&message=12304&color=informational&logo=slickpic)](https://github.com/nvuillam/node-sarif-builder/blob/main/docs/github-dependents-info.md)
+[![MegaLinter](https://github.com/nvuillam/node-sarif-builder/actions/workflows/mega-linter.yml/badge.svg?branch=main)](https://github.com/nvuillam/node-sarif-builder/actions/workflows/mega-linter.yml?query=branch%3Amain)
 [![GitHub stars](https://img.shields.io/github/stars/nvuillam/node-sarif-builder?label=stars&cacheSeconds=3600)](https://github.com/nvuillam/node-sarif-builder/stargazers/)
 
 Module to easily build SARIF logs within a javascript / typescript application
@@ -183,7 +207,8 @@ Module to easily build SARIF logs within a javascript / typescript application
 [![Version](https://img.shields.io/npm/v/markdown-table-formatter.svg)](https://npmjs.org/package/markdown-table-formatter)
 [![Downloads/week](https://img.shields.io/npm/dw/markdown-table-formatter.svg)](https://npmjs.org/package/markdown-table-formatter)
 [![Downloads/total](https://img.shields.io/npm/dt/markdown-table-formatter.svg)](https://npmjs.org/package/markdown-table-formatter)
-[![MegaLinter](https://github.com/nvuillam/markdown-table-formatter/workflows/Mega-Linter/badge.svg)](https://github.com/nvuillam/mega-linter#readme)
+[![Used by](https://img.shields.io/static/v1?label=Used%20by&message=167&color=informational&logo=slickpic)](https://github.com/nvuillam/markdown-table-formatter/blob/main/docs/github-dependents-info.md)
+[![Mega-Linter](https://github.com/nvuillam/markdown-table-formatter/actions/workflows/mega-linter.yml/badge.svg?branch=main)](https://github.com/nvuillam/markdown-table-formatter/actions/workflows/mega-linter.yml?query=branch%3Amain)
 [![GitHub stars](https://img.shields.io/github/stars/nvuillam/markdown-table-formatter?label=stars&cacheSeconds=3600)](https://github.com/nvuillam/markdown-table-formatter/stargazers/)
 
 Utility to automatically format markdown tables in files
@@ -197,8 +222,9 @@ Utility to automatically format markdown tables in files
 [![PyPI](https://img.shields.io/pypi/v/github-dependents-info)](https://pypi.org/project/github-dependents-info/)
 [![PyPI - Downloads](https://img.shields.io/pypi/dm/github-dependents-info)](https://pypi.org/project/github-dependents-info/)
 [![GitHub stars](https://img.shields.io/github/stars/nvuillam/github-dependents-info?cacheSeconds=3600)](https://github.com/nvuillam/github-dependents-info/stargazers/)
-[![Build status](https://github.com/nvuillam/github-dependents-info/workflows/build/badge.svg?branch=main&event=push)](https://github.com/nvuillam/github-dependents-info/actions?query=workflow%3Abuild)
-[![MegaLinter](https://github.com/nvuillam/github-dependents-info/workflows/MegaLinter/badge.svg?branch=main)](https://oxsecurity.github.io/megalinter)
+[![Used by](https://img.shields.io/static/v1?label=Used%20by&message=56&color=informational&logo=slickpic)](https://github.com/nvuillam/github-dependents-info/blob/main/docs/github-dependents-info.md)
+[![Build status](https://github.com/nvuillam/github-dependents-info/actions/workflows/build.yml/badge.svg?branch=main)](https://github.com/nvuillam/github-dependents-info/actions/workflows/build.yml?query=branch%3Amain)
+[![MegaLinter](https://github.com/nvuillam/github-dependents-info/actions/workflows/mega-linter.yml/badge.svg?branch=main)](https://github.com/nvuillam/github-dependents-info/actions/workflows/mega-linter.yml?query=branch%3Amain)
 [![License](https://img.shields.io/github/license/nvuillam/github-dependents-info)](https://github.com/nvuillam/github-dependents-info/blob/master/LICENSE)
 
 Collect information about dependencies between a github repo and other repositories. Results available in JSON, markdown and badge
@@ -211,29 +237,65 @@ Collect information about dependencies between a github repo and other repositor
 
 ### Agenda
 
-#### Polish Dreamin '26
-
-Refresh your full sandboxes without needing to reconfigure everything
-
-Wroclaw, Poland, 20/03/2026
-
-<img width="1200" height="1200" alt="image" src="https://github.com/user-attachments/assets/611b1a0d-f966-4443-a641-c357a14ef099" />
-
-#### [Dream Ole '26](https://dreamole.es/)
-
-Refresh your full sandboxes without needing to reconfigure everything
-
-Valencia, Spain, 27/03/2026
-
-<img width="976" height="549" alt="Untitled design (18)" src="https://github.com/user-attachments/assets/352bb6df-0b38-4ddb-94f0-8c95dd848bc5" />
+No event planned for now
 
 ### Past events
+
+#### [North Africa Dreamin' 2026](https://www.linkedin.com/posts/nad2026-trailblazercommunity-salesforce-share-7488021542417821696-f-Yd/)
+
+Non-deterministic + deterministic Agentic Engineering: Delegate your Salesforce job to Agents but ensure their reliability with CI/CD
+
+Casablanca, Morocco - October 24, 2026
+
+<img width="800" height="800" alt="image" src="https://github.com/user-attachments/assets/c5ff790c-48c3-4673-8c19-f1db63ff8971" />
+
+---
+
+#### [Czech Dreamin '26](https://czechdreamin.com/)
+
+Refresh your full sandboxes without needing to reconfigure everything
+
+Prague, Czechia - May 29, 2026
+
+<img width="1280" height="591" alt="image" src="https://github.com/user-attachments/assets/fe84473e-508c-4e3d-a2b5-5eaaae24a575" />
+
+---
+
+#### [Wir Sind Ohana '26](https://wirsindohana.de/)
+
+When was the last time you refreshed your sandboxes to have fresh data?
+
+Berlin, Germany - May 8, 2026
+
+<img width="1217" height="913" alt="image" src="https://github.com/user-attachments/assets/a2aaf53d-4b33-4370-a225-2453fdf766e6" />
+
+---
+
+#### Dream Ole '26
+
+Refresh your full sandboxes without needing to reconfigure everything, with [Louise Lockie](https://www.linkedin.com/in/louise-lockie/)
+
+Valencia, Spain - March 27, 2026
+
+<img width="1216" height="913" alt="image" src="https://github.com/user-attachments/assets/50c6fec2-4061-4ec4-b9f8-c9e4a8f2d7d1" />
+
+---
+
+#### [Polish Dreamin '26](https://coffeeforce.pl/dreamin/speaker/nicolas-vuillamy/)
+
+Refresh your full sandboxes without needing to reconfigure everything
+
+Wroclaw, Poland - March 20, 2026
+
+<img width="951" height="753" alt="image" src="https://github.com/user-attachments/assets/4cebe084-f7b6-4d6e-aa22-c3cb305222ea" />
+
+---
 
 #### [French Touch Dreamin '25](https://frenchtouchdreamin.com/index.php/sessions/refresh-your-full-sandboxes-without-needing-to-reconfigure-everything/)
 
 Refresh your full sandboxes without needing to reconfigure everything, with [Mehdi Abdennasser](https://www.linkedin.com/in/mehdi-abdennasser/)
 
-Paris, France — 02/12/2025
+Paris, France - December 2, 2025
 
 <img width="1920" height="1080" alt="Untitled design (14)" src="https://github.com/user-attachments/assets/853b9d66-973e-43ef-bfcf-fe044d1d4d94" />
 
@@ -243,7 +305,7 @@ Paris, France — 02/12/2025
 
 Why you don't need DevOps vendors tools
 
-London, UK — 20/11/2025
+London, UK - November 20, 2025
 
 <img width="1920" height="1080" alt="Untitled design (13)" src="https://github.com/user-attachments/assets/d626363c-64af-43fb-b0a0-d2f0afcb9c1d" />
 
@@ -253,7 +315,7 @@ London, UK — 20/11/2025
 
 Auto-generate your SF project Documentation site with open-source and Agentforce
 
-London, UK — 06/01/2025
+London, UK - January 6, 2025
 
 ![image](https://github.com/user-attachments/assets/9b99120c-b660-4f67-b734-793148ac9d00)
 
@@ -261,9 +323,9 @@ London, UK — 06/01/2025
 
 #### Czech Dreamin (2025)
 
-Auto-generate your SF project Documentation site with open-source and Agentfforce — with [Mariia Pyvovarchuk](https://www.linkedin.com/in/mpyvo/)
+Auto-generate your SF project Documentation site with open-source and Agentfforce - with [Mariia Pyvovarchuk](https://www.linkedin.com/in/mpyvo/)
 
-Prague, Czechia — 30/05/2025
+Prague, Czechia - May 30, 2025
 
 <img width="1920" height="1080" alt="Untitled design (15)" src="https://github.com/user-attachments/assets/e6b8c6ae-f2aa-4af0-96a5-11b117deeb0e" />
 
@@ -271,7 +333,7 @@ Prague, Czechia — 30/05/2025
 
 #### Salesforce Trailblazer Lyon Admin Group
 
-[Techs for Admins: Afterwork Salesforce Inspector Reloaded & sfdx-hardis](https://trailblazercommunitygroups.com/events/details/salesforce-salesforce-admin-group-lyon-france-presents-afterwork-salesforce-inspector-reloaded-et-sfdx-hardis-avec-cloudity/) — with Thomas Prouvot
+[Techs for Admins: Afterwork Salesforce Inspector Reloaded & sfdx-hardis](https://trailblazercommunitygroups.com/events/details/salesforce-salesforce-admin-group-lyon-france-presents-afterwork-salesforce-inspector-reloaded-et-sfdx-hardis-avec-cloudity/) - with Thomas Prouvot
 
 Lyon, France
 
@@ -281,7 +343,7 @@ Lyon, France
 
 #### [Dreamforce 2024](https://www.salesforce.com/dreamforce/)
 
-[Save the Day by Monitoring Your Org with Open-Source Tools](https://reg.salesforce.com/flow/plus/df24/sessioncatalog/page/catalog/session/1718915808069001Q7HH) — with Olga Shirikova
+[Save the Day by Monitoring Your Org with Open-Source Tools](https://reg.salesforce.com/flow/plus/df24/sessioncatalog/page/catalog/session/1718915808069001Q7HH) - with Olga Shirikova
 
 San Francisco, USA
 
@@ -291,7 +353,7 @@ San Francisco, USA
 
 #### [Wir Sind Ohana](https://www.wirsindohana.de/)
 
-Automate the Monitoring of your Salesforce orgs with open-source tools only ! — with Yosra Saidani
+Automate the Monitoring of your Salesforce orgs with open-source tools only ! - with Yosra Saidani
 
 Berlin, Germany
 
@@ -301,7 +363,7 @@ Berlin, Germany
 
 #### [Polish Dreamin '24](https://coffeeforce.pl/dreamin/)
 
-[Easy and complete Salesforce CI/CD with open-source only !](https://coffeeforce.pl/dreamin/speaker/nicolas-vuillamy/) — with Wojciech Suwiński
+[Easy and complete Salesforce CI/CD with open-source only !](https://coffeeforce.pl/dreamin/speaker/nicolas-vuillamy/) - with Wojciech Suwiński
 
 Wroclaw, Poland
 
@@ -311,7 +373,7 @@ Wroclaw, Poland
 
 #### [Salesforce World Tour Paris 2024](https://reg.salesforce.com/flow/plus/wtparis24/sessioncatalog/page/Catalog)
 
-[La French Touch': l'open-source premium pour Trailblazers (FR)](https://fr.slideshare.net/slideshows/la-french-touch-lopensource-premium-pour-trailblazers/266764588) — with Fabien Taillon
+[La French Touch': l'open-source premium pour Trailblazers (FR)](https://fr.slideshare.net/slideshows/la-french-touch-lopensource-premium-pour-trailblazers/266764588) - with Fabien Taillon
 
 Paris, France
 
@@ -322,9 +384,8 @@ Paris, France
 #### MegaLinter presentation & workshop (Starinux association)
 
 Presentation & workshop for [Starinux association](https://www.starinux.org/index.php)
-2023-02-03
 
-Paris, France
+Paris, France - February 3, 2023
 
 ![image](https://github.com/nvuillam/nvuillam/assets/17500430/d26029d4-378b-4103-91f7-e331c61daa3f)
 
@@ -332,9 +393,9 @@ Paris, France
 
 #### [DevCon #20](https://www.programmez.com/page-devcon/devcon-20-100-securite-qualite-du-code)
 
-100% Sécurité et qualité du code (FR) — at [ESGI School](https://www.esgi.fr/)
+100% Sécurité et qualité du code (FR) - at [ESGI School](https://www.esgi.fr/)
 
-Paris, France, 2023-12-14
+Paris, France - December 14, 2023
 
 ![image](https://github.com/nvuillam/nvuillam/assets/17500430/51a612cf-7bcd-4f9f-a85f-f18fc34abcb4)
 
@@ -342,7 +403,7 @@ Paris, France, 2023-12-14
 
 #### [French Touch Dreamin '23](https://frenchtouchdreamin.com/)
 
-[Automate the Monitoring of your Salesforce orgs with open-source tools only !](https://frenchtouchdreamin.com/index.php/schedule/) — with Maxime Guenego
+[Automate the Monitoring of your Salesforce orgs with open-source tools only !](https://frenchtouchdreamin.com/index.php/schedule/) - with Maxime Guenego
 
 Paris, France
 
@@ -352,7 +413,7 @@ Paris, France
 
 #### [French Touch Dreamin '23](https://frenchtouchdreamin.com/)
 
-[Aim for Flow Excellence with the Lightning Flow Scanner](https://frenchtouchdreamin.com/index.php/schedule/) — with Fabian Kramer
+[Aim for Flow Excellence with the Lightning Flow Scanner](https://frenchtouchdreamin.com/index.php/schedule/) - with Fabian Kramer
 
 Paris, France
 
@@ -362,7 +423,7 @@ Paris, France
 
 #### Dreamforce 2023
 
-[Easy Salesforce CI/CD with open-source and clicks only thanks to sfdx-hardis!](https://reg.salesforce.com/flow/plus/df23/sessioncatalog/page/catalog/session/1684196389783001OqEl) — with Jean-Pierre Rizzi
+[Easy Salesforce CI/CD with open-source and clicks only thanks to sfdx-hardis!](https://reg.salesforce.com/flow/plus/df23/sessioncatalog/page/catalog/session/1684196389783001OqEl) - with Jean-Pierre Rizzi
 
 San Francisco, USA
 
@@ -372,7 +433,7 @@ San Francisco, USA
 
 #### Dreamforce 2023
 
-[Build Innovative Tools With CLI Plug-Ins, the sf Way](https://reg.salesforce.com/flow/plus/df23/sessioncatalog/page/catalog/session/1684196389689001O7uD) — with Andres Catalan and Shane Mc Laughlin
+[Build Innovative Tools With CLI Plug-Ins, the sf Way](https://reg.salesforce.com/flow/plus/df23/sessioncatalog/page/catalog/session/1684196389689001O7uD) - with Andres Catalan and Shane Mc Laughlin
 
 San Francisco, USA
 
@@ -382,7 +443,7 @@ San Francisco, USA
 
 #### Yeur Dreamin' 2023
 
-An easy and complete Salesforce CI/CD release management with open-source only ! — with Angélique Picoreau
+An easy and complete Salesforce CI/CD release management with open-source only ! - with Angélique Picoreau
 
 Brussels, Belgium
 
@@ -403,7 +464,7 @@ Paris, France
 
 ## Webinars & Podcasts
 
-- DevOps Diaries with Jack McCurdy, 2025: _**Episode 067 — Nicolas Vuillamy: CTO, DevOps enthusiast, and open-source champion!**_
+- DevOps Diaries with Jack McCurdy, 2026: _**Episode 067 - Nicolas Vuillamy: CTO, DevOps enthusiast, and open-source champion!**_
 
 [![Video](https://github.com/user-attachments/assets/9896613c-9eb1-49d6-8769-3a91c84a12fa)](https://www.youtube.com/watch?v=uNUMt4TFC7w)
 
@@ -447,7 +508,7 @@ Paris, France
 
 _(paper, in [Programmez Magazine (FR)](https://www.programmez.com/))_
 
-[![image](https://github.com/nvuillam/nvuillam/assets/17500430/9c280b00-a3bd-4417-9c0c-f1605c22fa8b)]((https://www.programmez.com/magazine/article/megalinter-votre-meilleur-allie-pour-du-code-clean-et-securise)) 
+[![image](https://github.com/nvuillam/nvuillam/assets/17500430/9c280b00-a3bd-4417-9c0c-f1605c22fa8b)](https://www.programmez.com/magazine/article/megalinter-votre-meilleur-allie-pour-du-code-clean-et-securise) 
 
 _(paper, in [Programmez Magazine (FR)](https://www.programmez.com/))_
 
@@ -490,12 +551,6 @@ _(paper, in [Programmez Magazine (FR)](https://www.programmez.com/))_
 ## Some stats
 
 [![committers.top badge](https://user-badge.committers.top/france_public/nvuillam.svg)](https://user-badge.committers.top/france_public/nvuillam)
-
-![Anurag's github stats](https://github-readme-stats.vercel.app/api?username=nvuillam&theme=dark&show_icons=true)
-
-[![trophy](https://github-profile-trophy.vercel.app/?username=nvuillam&theme=onedark)](https://github.com/ryo-ma/github-profile-trophy)  
-  
-![nvuillam's Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=nvuillam&langs_count=8&theme=radical&layout=compact&card_width=445)
 
 [![Stackexchange profile](https://stackexchange.com/users/flair/8652527.png)](https://stackexchange.com/users/8652527)
 
