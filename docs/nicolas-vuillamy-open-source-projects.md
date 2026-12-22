@@ -1,17 +1,17 @@
 I created and still maintain several open-source projects:
 
-| Project | Description | Stats |
-| --- | --- | --- |
-| [MegaLinter](#megalinter) | Open-source CI/CD linter to ensure code consistency across projects | [![GitHub stars](https://img.shields.io/github/stars/megalinter/megalinter?cacheSeconds=3600)](https://github.com/megalinter/megalinter/stargazers/) |
-| [sfdx-hardis](#sfdx-hardis) | Salesforce DX plugin with many productivity commands | [![Downloads/week](https://img.shields.io/npm/dw/sfdx-hardis.svg)](https://npmjs.org/package/sfdx-hardis) |
-| [vscode-sfdx-hardis](#vscode-sfdx-hardis) | VS Code extension embedding `sfdx-hardis` for GUI workflows | [![Open VSX Downloads](https://img.shields.io/open-vsx/dt/NicolasVuillamy/vscode-sfdx-hardis?label=installs)](https://open-vsx.org/extension/NicolasVuillamy/vscode-sfdx-hardis) |
-| [npm-groovy-lint](#npm-groovy-lint) | Groovy linter, formatter and auto-fixer | [![Downloads/week](https://img.shields.io/npm/dw/npm-groovy-lint.svg)](https://npmjs.org/package/npm-groovy-lint) |
-| [vscode-groovy-lint](#vscode-groovy-lint) | VS Code extension wrapping `npm-groovy-lint` | [![Open VSX Downloads](https://img.shields.io/open-vsx/dt/NicolasVuillamy/vscode-groovy-lint?label=installs)](https://open-vsx.org/extension/NicolasVuillamy/vscode-groovy-lint) |
-| [java-caller](#java-caller) | Library to deliver and execute Java apps from Node/npm | [![Downloads/week](https://img.shields.io/npm/dw/java-caller.svg)](https://www.npmjs.com/package/java-caller) |
-| [njre](#njre) | Library to install and use a Java runtime (JRE or JDK) from Node/npm | [![Downloads/week](https://img.shields.io/npm/dw/njre.svg)](https://www.npmjs.com/package/njre) |
-| [node-sarif-builder](#node-sarif-builder) | Module to build SARIF logs in JavaScript/TypeScript apps | [![Downloads/week](https://img.shields.io/npm/dw/node-sarif-builder.svg)](https://npmjs.org/package/node-sarif-builder) |
-| [markdown-table-formatter](#markdown-table-formatter) | Utility to automatically format markdown tables | [![Downloads/week](https://img.shields.io/npm/dw/markdown-table-formatter.svg)](https://npmjs.org/package/markdown-table-formatter) |
-| [github-dependents-info](#github-dependents-info) | Collect info about repo dependents; outputs JSON, markdown and badge | [![PyPI - Downloads](https://img.shields.io/pypi/dm/github-dependents-info)](https://pypi.org/project/github-dependents-info/) |
+| Project                                               | Description                                                          | Stats                                                                                                                                                                            |
+|-------------------------------------------------------|----------------------------------------------------------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| [MegaLinter](#megalinter)                             | Open-source CI/CD linter to ensure code consistency across projects  | [![GitHub stars](https://img.shields.io/github/stars/megalinter/megalinter?cacheSeconds=3600)](https://github.com/megalinter/megalinter/stargazers/)                             |
+| [sfdx-hardis](#sfdx-hardis)                           | Salesforce DX plugin with many productivity commands                 | [![Downloads/week](https://img.shields.io/npm/dw/sfdx-hardis.svg)](https://npmjs.org/package/sfdx-hardis)                                                                        |
+| [vscode-sfdx-hardis](#vscode-sfdx-hardis)             | VS Code extension embedding `sfdx-hardis` for GUI workflows          | [![Open VSX Downloads](https://img.shields.io/open-vsx/dt/NicolasVuillamy/vscode-sfdx-hardis?label=installs)](https://open-vsx.org/extension/NicolasVuillamy/vscode-sfdx-hardis) |
+| [npm-groovy-lint](#npm-groovy-lint)                   | Groovy linter, formatter and auto-fixer                              | [![Downloads/week](https://img.shields.io/npm/dw/npm-groovy-lint.svg)](https://npmjs.org/package/npm-groovy-lint)                                                                |
+| [vscode-groovy-lint](#vscode-groovy-lint)             | VS Code extension wrapping `npm-groovy-lint`                         | [![Open VSX Downloads](https://img.shields.io/open-vsx/dt/NicolasVuillamy/vscode-groovy-lint?label=installs)](https://open-vsx.org/extension/NicolasVuillamy/vscode-groovy-lint) |
+| [java-caller](#java-caller)                           | Library to deliver and execute Java apps from Node/npm               | [![Downloads/week](https://img.shields.io/npm/dw/java-caller.svg)](https://www.npmjs.com/package/java-caller)                                                                    |
+| [njre](#njre)                                         | Library to install and use a Java runtime (JRE or JDK) from Node/npm | [![Downloads/week](https://img.shields.io/npm/dw/njre.svg)](https://www.npmjs.com/package/njre)                                                                                  |
+| [node-sarif-builder](#node-sarif-builder)             | Module to build SARIF logs in JavaScript/TypeScript apps             | [![Downloads/week](https://img.shields.io/npm/dw/node-sarif-builder.svg)](https://npmjs.org/package/node-sarif-builder)                                                          |
+| [markdown-table-formatter](#markdown-table-formatter) | Utility to automatically format markdown tables                      | [![Downloads/week](https://img.shields.io/npm/dw/markdown-table-formatter.svg)](https://npmjs.org/package/markdown-table-formatter)                                              |
+| [github-dependents-info](#github-dependents-info)     | Collect info about repo dependents; outputs JSON, markdown and badge | [![PyPI - Downloads](https://img.shields.io/pypi/dm/github-dependents-info)](https://pypi.org/project/github-dependents-info/)                                                   |
 
 I also contribute to many others :)
 
@@ -34,7 +34,7 @@ MegaLinter is an **Open-Source** tool for **CI/CD workflows** that analyzes the 
 Supporting [**66** languages](https://megalinter.io/latest/supported-linters/#languages), [**22** formats](https://megalinter.io/latest/supported-linters/#formats), [**20** tooling formats](https://megalinter.io/latest/supported-linters/#tooling-formats) and **ready to use out of the box**, as a GitHub action or any CI system **highly configurable** and **free for all uses**.
 
 - Online documentation: <https://megalinter.io/>
-- Repository: https://github.com/oxsecurity/megalinter
+- Repository: <https://github.com/oxsecurity/megalinter>
 
 ---
 
@@ -56,7 +56,7 @@ Salesforce DX plugin with lots of useful commands allowing to:
 - [Define a complete CI/CD Pipeline for your Salesforce project](https://sfdx-hardis.cloudity.com/salesforce-ci-cd-home/)
 - [Backup Metadatas and monitor any Salesforce org](https://sfdx-hardis.cloudity.com/salesforce-monitoring-home/)
 
-References: 
+References:
 
 - Online documentation: <https://hardisgroupcom.github.io/sfdx-hardis/>
 - Repository: <https://github.com/hardisgroupcom/sfdx-hardis>
@@ -151,7 +151,7 @@ Library to easily install and use a Java runtime (JRE or JDK) from a Node applic
 
 Module to easily build SARIF logs within a javascript / typescript application
 
-- Repository: https://github.com/nvuillam/node-sarif-builder
+- Repository: <https://github.com/nvuillam/node-sarif-builder>
 
 ---
 
@@ -168,7 +168,7 @@ Module to easily build SARIF logs within a javascript / typescript application
 
 Utility to automatically format markdown tables in files
 
-- Repository: https://github.com/nvuillam/markdown-table-formatter
+- Repository: <https://github.com/nvuillam/markdown-table-formatter>
 
 ---
 
@@ -184,6 +184,6 @@ Utility to automatically format markdown tables in files
 
 Collect information about dependencies between a github repo and other repositories. Results available in JSON, markdown and badge
 
-- Repository: https://github.com/nvuillam/github-dependents-info/
+- Repository: <https://github.com/nvuillam/github-dependents-info/>
 
 ---

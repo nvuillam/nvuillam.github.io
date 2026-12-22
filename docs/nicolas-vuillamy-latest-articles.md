@@ -2,7 +2,7 @@
 
 _(paper, in [Programmez Magazine (FR)](https://www.programmez.com/))_
 
-[![image](https://github.com/nvuillam/nvuillam/assets/17500430/9c280b00-a3bd-4417-9c0c-f1605c22fa8b)](https://www.programmez.com/magazine/article/megalinter-votre-meilleur-allie-pour-du-code-clean-et-securise) 
+[![image](https://github.com/nvuillam/nvuillam/assets/17500430/9c280b00-a3bd-4417-9c0c-f1605c22fa8b)](https://www.programmez.com/magazine/article/megalinter-votre-meilleur-allie-pour-du-code-clean-et-securise)
 
 _(paper, in [Programmez Magazine (FR)](https://www.programmez.com/))_
 
@@ -11,7 +11,7 @@ _(paper, in [Programmez Magazine (FR)](https://www.programmez.com/))_
 <a target="_blank" href="https://github-readme-medium-recent-article.vercel.app/medium/@nicolasvuillamy/0"><img src="https://github-readme-medium-recent-article.vercel.app/medium/@nicolasvuillamy/0" alt="Recent Article 0">
   
 <a target="_blank" href="https://github-readme-medium-recent-article.vercel.app/medium/@nicolasvuillamy/1"><img src="https://github-readme-medium-recent-article.vercel.app/medium/@nicolasvuillamy/1" alt="Recent Article 1">
-    
+
 <a target="_blank" href="https://github-readme-medium-recent-article.vercel.app/medium/@nicolasvuillamy/2"><img src="https://github-readme-medium-recent-article.vercel.app/medium/@nicolasvuillamy/2" alt="Recent Article 2">
   
 <a target="_blank" href="https://github-readme-medium-recent-article.vercel.app/medium/@nicolasvuillamy/3"><img src="https://github-readme-medium-recent-article.vercel.app/medium/@nicolasvuillamy/3" alt="Recent Article 3">
