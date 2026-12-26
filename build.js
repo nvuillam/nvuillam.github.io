@@ -41,7 +41,7 @@ if (fs.existsSync(readmePath)) {
 
 function slugify(s){
   return s.toString().toLowerCase()
-    .replace(/[#_*`\[\]()]/g,'')
+    .replace(/[#_*`[\]()]/g,'')
     .replace(/[^a-z0-9]+/g,'-')
     .replace(/(^-|-$)/g,'')
     .slice(0,60) || 'page';
@@ -121,7 +121,7 @@ const slugToFile = {};
 planned.forEach(p => { slugToFile[p.slug] = p.filename; });
 
 function replaceAnchorLinks(text) {
-  return text.replace(/\[([^\]]+)\]\(#([^\)]+)\)/g, (m, label, anchor) => {
+  return text.replace(/\[([^\]]+)\]\(#([^)]+)\)/g, (m, label, anchor) => {
     const norm = slugify(anchor);
     if (slugToFile[norm]) return `[${label}](${slugToFile[norm]})`;
     return m;
