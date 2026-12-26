@@ -22,11 +22,11 @@ I also contribute to many others :)
 [![MegaLinter Banner](https://github.com/oxsecurity/megalinter/raw/main/docs/assets/images/megalinter-banner.png)](https://megalinter.io)
 
 ![GitHub release](https://img.shields.io/github/v/release/megalinter/megalinter?sort=semver)
-[![Docker Pulls](https://img.shields.io/badge/docker%20pulls-30.4M-blue)](https://megalinter.io/latest/flavors/)
+[![Docker Pulls](https://img.shields.io/badge/docker%20pulls-30.6M-blue)](https://megalinter.io/latest/flavors/)
 [![Downloads/week](https://img.shields.io/npm/dw/mega-linter-runner.svg)](https://npmjs.org/package/mega-linter-runner)
 [![GitHub stars](https://img.shields.io/github/stars/megalinter/megalinter?cacheSeconds=3600)](https://github.com/megalinter/megalinter/stargazers/)
 [![GitHub contributors](https://img.shields.io/github/contributors/oxsecurity/megalinter.svg)](https://gitHub.com/oxsecurity/megalinter/graphs/contributors/)
-[![Used by](https://img.shields.io/static/v1?label=Used%20by&message=6526&color=informational&logo=slickpic)](https://github.com/oxsecurity/megalinter/blob/main/docs/used-by-stats.md)
+[![Used by](https://img.shields.io/static/v1?label=Used%20by&message=6541&color=informational&logo=slickpic)](https://github.com/oxsecurity/megalinter/blob/main/docs/used-by-stats.md)
 [![MegaLinter](https://github.com/oxsecurity/megalinter/actions/workflows/mega-linter.yml/badge.svg?branch=main)](https://github.com/oxsecurity/megalinter/actions/workflows/mega-linter.yml?query=branch%3Amain)
 
 MegaLinter is an **Open-Source** tool for **CI/CD workflows** that analyzes the **consistency of your code**, **IAC**, **configuration**, and **scripts** in your repository sources, to **ensure all your projects sources are clean and formatted** whatever IDE/toolbox is used by their developers, powered by [**OX Security**](https://www.ox.security/?ref=megalinter).
@@ -45,7 +45,7 @@ Supporting [**66** languages](https://megalinter.io/latest/supported-linters/#la
 [![Version](https://img.shields.io/npm/v/sfdx-hardis.svg)](https://npmjs.org/package/sfdx-hardis)
 [![Downloads/week](https://img.shields.io/npm/dw/sfdx-hardis.svg)](https://npmjs.org/package/sfdx-hardis)
 [![Downloads/total](https://img.shields.io/npm/dt/sfdx-hardis.svg)](https://npmjs.org/package/sfdx-hardis)
-![Docker Pulls](https://img.shields.io/docker/pulls/hardisgroupcom/sfdx-hardis)
+[![Docker Pulls](https://img.shields.io/badge/Docker%20Pulls-408.9k-blue)](https://hub.docker.com/r/hardisgroupcom/sfdx-hardis/tags)
 [![GitHub stars](https://img.shields.io/github/stars/hardisgroupcom/sfdx-hardis?cacheSeconds=3600)](https://github.com/hardisgroupcom/sfdx-hardis/stargazers/)
 [![GitHub contributors](https://img.shields.io/github/contributors/hardisgroupcom/sfdx-hardis.svg)](https://gitHub.com/hardisgroupcom/sfdx-hardis/graphs/contributors/)
 [![MegaLinter](https://github.com/hardisgroupcom/sfdx-hardis/actions/workflows/mega-linter.yml/badge.svg?branch=main)](https://github.com/hardisgroupcom/sfdx-hardis/actions/workflows/mega-linter.yml?query=branch%3Amain)
@@ -68,7 +68,7 @@ References:
 [![SFDX Hardis for VS Code](https://github.com/hardisgroupcom/sfdx-hardis/raw/main/docs/assets/images/vscode-extension-collage.png)](https://marketplace.visualstudio.com/items?itemName=NicolasVuillamy.vscode-sfdx-hardis)
 
 [![Visual Studio Marketplace Version](https://img.shields.io/github/v/release/hardisgroupcom/vscode-sfdx-hardis?label=VS%20Marketplace&color=blue)](https://marketplace.visualstudio.com/items?itemName=NicolasVuillamy.vscode-sfdx-hardis)
-[![Visual Studio Marketplace Installs](https://img.shields.io/badge/VS%20Code%20installs-15.9k-blue)](https://marketplace.visualstudio.com/items?itemName=NicolasVuillamy.vscode-sfdx-hardis)
+[![Visual Studio Marketplace Installs](https://img.shields.io/badge/VS%20Code%20installs-16.0k-blue)](https://marketplace.visualstudio.com/items?itemName=NicolasVuillamy.vscode-sfdx-hardis)
 [![Open VSX Downloads](https://img.shields.io/open-vsx/dt/NicolasVuillamy/vscode-sfdx-hardis?label=Open%20VSX%20installs)](https://open-vsx.org/extension/NicolasVuillamy/vscode-sfdx-hardis)
 [![Mega-Linter](https://github.com/hardisgroupcom/vscode-sfdx-hardis/actions/workflows/mega-linter.yml/badge.svg?branch=main)](https://github.com/hardisgroupcom/vscode-sfdx-hardis/actions/workflows/mega-linter.yml?query=branch%3Amain)
 [![GitHub stars](https://img.shields.io/github/stars/hardisgroupcom/vscode-sfdx-hardis?label=stars&cacheSeconds=3600)](https://github.com/hardisgroupcom/vscode-sfdx-hardis/stargazers/)
@@ -87,7 +87,7 @@ References:
 [![Mega-Linter](https://github.com/nvuillam/npm-groovy-lint/actions/workflows/mega-linter.yml/badge.svg?branch=main)](https://github.com/nvuillam/npm-groovy-lint/actions/workflows/mega-linter.yml)
 [![GitHub stars](https://img.shields.io/github/stars/nvuillam/npm-groovy-lint?label=stars&cacheSeconds=3600)](https://github.com/nvuillam/npm-groovy-lint/stargazers/)
 [![Docker Pulls](https://img.shields.io/docker/pulls/nvuillam/npm-groovy-lint)](https://hub.docker.com/r/nvuillam/npm-groovy-lint)
-[![Used by](https://img.shields.io/static/v1?label=Used%20by&message=72&color=informational&logo=slickpic)](https://github.com/nvuillam/npm-groovy-lint/blob/main/docs/github-dependents-info.md)
+[![Used by](https://img.shields.io/static/v1?label=Used%20by&message=73&color=informational&logo=slickpic)](https://github.com/nvuillam/npm-groovy-lint/blob/main/docs/github-dependents-info.md)
 
 Groovy linter, formatter and auto-fixer
 
@@ -115,7 +115,7 @@ Groovy linter, formatter and auto-fixer
 [![Version](https://img.shields.io/npm/v/java-caller.svg)](https://www.npmjs.com/package/java-caller)
 [![Downloads/week](https://img.shields.io/npm/dw/java-caller.svg)](https://npmjs.org/package/java-caller)
 [![Downloads/total](https://img.shields.io/npm/dt/java-caller.svg)](https://npmjs.org/package/java-caller)
-[![Used by](https://img.shields.io/static/v1?label=Used%20by&message=188&color=informational&logo=slickpic)](https://github.com/nvuillam/node-java-caller/blob/main/docs/github-dependents-info.md)
+[![Used by](https://img.shields.io/static/v1?label=Used%20by&message=190&color=informational&logo=slickpic)](https://github.com/nvuillam/node-java-caller/blob/main/docs/github-dependents-info.md)
 [![Mega-Linter](https://github.com/nvuillam/node-java-caller/actions/workflows/mega-linter.yml/badge.svg?branch=main)](https://github.com/nvuillam/node-java-caller/actions/workflows/mega-linter.yml?query=branch%3Amain)
 [![GitHub stars](https://img.shields.io/github/stars/nvuillam/node-java-caller?label=stars&cacheSeconds=3600)](https://GitHub.com/nvuillam/node-java-caller/stargazers/)
 
@@ -145,7 +145,7 @@ Library to easily install and use a Java runtime (JRE or JDK) from a Node applic
 [![Version](https://img.shields.io/npm/v/node-sarif-builder.svg)](https://npmjs.org/package/node-sarif-builder)
 [![Downloads/week](https://img.shields.io/npm/dw/node-sarif-builder.svg)](https://npmjs.org/package/node-sarif-builder)
 [![Downloads/total](https://img.shields.io/npm/dt/node-sarif-builder.svg)](https://npmjs.org/package/node-sarif-builder)
-[![Used by](https://img.shields.io/static/v1?label=Used%20by&message=12304&color=informational&logo=slickpic)](https://github.com/nvuillam/node-sarif-builder/blob/main/docs/github-dependents-info.md)
+[![Used by](https://img.shields.io/static/v1?label=Used%20by&message=12777&color=informational&logo=slickpic)](https://github.com/nvuillam/node-sarif-builder/blob/main/docs/github-dependents-info.md)
 [![MegaLinter](https://github.com/nvuillam/node-sarif-builder/actions/workflows/mega-linter.yml/badge.svg?branch=main)](https://github.com/nvuillam/node-sarif-builder/actions/workflows/mega-linter.yml?query=branch%3Amain)
 [![GitHub stars](https://img.shields.io/github/stars/nvuillam/node-sarif-builder?label=stars&cacheSeconds=3600)](https://github.com/nvuillam/node-sarif-builder/stargazers/)
 
@@ -162,7 +162,7 @@ Module to easily build SARIF logs within a javascript / typescript application
 [![Version](https://img.shields.io/npm/v/markdown-table-formatter.svg)](https://npmjs.org/package/markdown-table-formatter)
 [![Downloads/week](https://img.shields.io/npm/dw/markdown-table-formatter.svg)](https://npmjs.org/package/markdown-table-formatter)
 [![Downloads/total](https://img.shields.io/npm/dt/markdown-table-formatter.svg)](https://npmjs.org/package/markdown-table-formatter)
-[![Used by](https://img.shields.io/static/v1?label=Used%20by&message=167&color=informational&logo=slickpic)](https://github.com/nvuillam/markdown-table-formatter/blob/main/docs/github-dependents-info.md)
+[![Used by](https://img.shields.io/static/v1?label=Used%20by&message=183&color=informational&logo=slickpic)](https://github.com/nvuillam/markdown-table-formatter/blob/main/docs/github-dependents-info.md)
 [![Mega-Linter](https://github.com/nvuillam/markdown-table-formatter/actions/workflows/mega-linter.yml/badge.svg?branch=main)](https://github.com/nvuillam/markdown-table-formatter/actions/workflows/mega-linter.yml?query=branch%3Amain)
 [![GitHub stars](https://img.shields.io/github/stars/nvuillam/markdown-table-formatter?label=stars&cacheSeconds=3600)](https://github.com/nvuillam/markdown-table-formatter/stargazers/)
 
@@ -177,7 +177,7 @@ Utility to automatically format markdown tables in files
 [![PyPI](https://img.shields.io/pypi/v/github-dependents-info)](https://pypi.org/project/github-dependents-info/)
 [![PyPI - Downloads](https://img.shields.io/pypi/dm/github-dependents-info)](https://pypi.org/project/github-dependents-info/)
 [![GitHub stars](https://img.shields.io/github/stars/nvuillam/github-dependents-info?cacheSeconds=3600)](https://github.com/nvuillam/github-dependents-info/stargazers/)
-[![Used by](https://img.shields.io/static/v1?label=Used%20by&message=56&color=informational&logo=slickpic)](https://github.com/nvuillam/github-dependents-info/blob/main/docs/github-dependents-info.md)
+[![Used by](https://img.shields.io/static/v1?label=Used%20by&message=58&color=informational&logo=slickpic)](https://github.com/nvuillam/github-dependents-info/blob/main/docs/github-dependents-info.md)
 [![Build status](https://github.com/nvuillam/github-dependents-info/actions/workflows/build.yml/badge.svg?branch=main)](https://github.com/nvuillam/github-dependents-info/actions/workflows/build.yml?query=branch%3Amain)
 [![MegaLinter](https://github.com/nvuillam/github-dependents-info/actions/workflows/mega-linter.yml/badge.svg?branch=main)](https://github.com/nvuillam/github-dependents-info/actions/workflows/mega-linter.yml?query=branch%3Amain)
 [![License](https://img.shields.io/github/license/nvuillam/github-dependents-info)](https://github.com/nvuillam/github-dependents-info/blob/master/LICENSE)

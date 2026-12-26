@@ -1,6 +1,12 @@
 ### Agenda
 
-No event planned for now
+#### [DevOps Dreamin' 2027](https://devopsdreamin.com/agenda/)
+
+Why with Agentic engineering you need even less DevOps Vendor tools than in 2025? - with [Téoman Sertcelik](https://devopsdreamin.com/speakers/teoman-sertcelik/)
+
+London, UK - January 28, 2027
+
+---
 
 ### Past events
 
@@ -64,7 +70,7 @@ Paris, France - December 2, 2025
 
 ---
 
-#### [DevOps Dreamin](https://devopsdreamin.com/agenda/)
+#### [DevOps Dreamin](https://web.archive.org/web/20260118015852/https://devopsdreamin.com/agenda/)
 
 Why you don't need DevOps vendors tools
 
