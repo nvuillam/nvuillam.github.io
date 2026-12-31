@@ -6,6 +6,10 @@
 
 [![Video](https://github.com/user-attachments/assets/383f6e9a-8102-42bc-be24-42663e9959d4)](https://www.youtube.com/watch?v=vtWx_IWoL9k)
 
+- Be More with Tom Bassett, 2025: _**Be More Open-Sourcerer with Nicolas Vuillamy**_
+
+[![image](https://i.scdn.co/image/ab6765630000ba8ab99a8fa42c363e2440bfb15e)](https://open.spotify.com/episode/5FdlP2kLDSoeFXluCHuwQb)
+
 - Apex Hours, 2025: _**Org monitoring with Grafana + AI generated doc**_
 
 [![Video](https://github.com/user-attachments/assets/b467fe8b-941e-41c5-891f-59a03a481042)](https://www.youtube.com/watch?v=oDaCh66pRcI)
